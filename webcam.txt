@@ -1,0 +1,8 @@
+# force using the USB camera device explicitly
+camera="usb"
+# resolution 640x480 @ 10fps, explicit device node with persistent path
+camera_usb_options="-r 640x380 -f 10 -d /dev/v4l/by-id/usb-SYX-231020-J_HD_Camera-video-index0"
+#camera_usb_options="-r 320x240 -f 10 -q 50 -d /dev/video4"
+camera_raspi_options="-fps 10"
+camera_http_webroot="./www-mjpgstreamer"
+camera_http_options="-n"

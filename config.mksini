@@ -1,0 +1,62 @@
+
+[fila]
+enable                         = 1
+
+
+[target]
+extruder                       = 230
+heaterbed                      = 80
+hot                            = 55
+
+
+[babystep]
+value                          = 0.000
+adxl_offset                    = 0.15
+
+
+[oobe]
+enable                         = 0
+
+
+[mks_ethernet]
+enable                         = 1
+
+
+[app_connection]
+method                         = 1
+
+
+[app_server]
+name                           = aliyun
+
+
+[beep]
+enable                         = 1
+
+
+[device_code]
+value                          = r29za1ch
+
+
+[device_state]
+state                          = standby_0.00
+
+
+[total]
+time                           = 136
+
+
+[pops]
+pop_1                          = false
+
+
+[app]
+token                          = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuaWNrX25hbWUiOiJjcGxvdXRhcmNob3UiLCJ1c2VyX2lkIjoiMzQ0NTk5MzQ0NjA0Nzc0NDAwIiwiaWF0IjoxNzcwMjQxMzAyLCJleHAiOjE3NzA4NDYxMDJ9.kk9sCsOCWO2-ANgse7lsSl6lhzGBN10SUSFpnPRbaJc
+username                       = cploutarchou
+avatar                         = 
+
+
+[led]
+enable                         = 0
+
+
