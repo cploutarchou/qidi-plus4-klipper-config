@@ -5,7 +5,7 @@ This repository contains the Klipper configuration for my QIDI Plus4 3D printer.
 ## Printer Specifications
 - **Model**: QIDI Plus4 V1.0.0
 - **Kinematics**: CoreXY
-- **Build Volume**: 307x325x285mm
+- **Build Volume**: 305x305x280mm
 - **MCU**: Dual MCU setup (GD32)
 - **Stepper Drivers**: TMC2240 (X/Y), TMC2209 (Z/Z1/Extruder)
 - **Probe**: Smart Effector
